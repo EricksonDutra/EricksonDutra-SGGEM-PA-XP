@@ -29,7 +29,7 @@ pluggy==1.6.0
 prompt-toolkit==3.0.36
 ptyprocess==0.7.0
 pure-eval==0.2.2
-Pygments==2.13.0
+Pygments==2.20.0
 PyJWT==2.11.0
 pyodbc==5.2.0
 pytest==9.0.2
